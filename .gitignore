@@ -1,0 +1,27 @@
+# Node / Vite
+node_modules/
+frontend/node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+backend/__pycache__/
+backend/accounts/__pycache__/
+backend/authsystem/__pycache__/
+backend/accounts/migrations/__pycache__/
+*.sqlite3
+backend/db.sqlite3
+.venv/
+venv/
+ENV/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
